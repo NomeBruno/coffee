@@ -4,9 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts para dar um toque especial -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -16,7 +14,6 @@
 
 <body>
     <div class="main-banner">
-
         <header>
             <div class="logo">
                 <i class="fa-solid fa-mug-hot"></i> COFFEE
@@ -25,22 +22,22 @@
                 <ul>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#destaques">Destaques</a></li>
-                    <li><a href="#depoimentos">Experiências</a></li>
-                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#promocao">Oferta</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#depoimentos">Avaliações</a></li>
                 </ul>
             </nav>
         </header>
 
         <div class="hero-content">
-            <h1>O sabor incomparável do verdadeiro café</h1>
+            <h1>O Sabor Incomparável do Verdadeiro Café</h1>
             <p>Grãos selecionados, torra artesanal e uma experiência única a cada xícara.</p>
             <a href="#destaques" class="btn">Conheça Nossos Cafés</a>
         </div>
-
     </div>
 
     <main>
-
+        <!-- Faixa Sobre -->
         <section class="faixa" id="sobre">
             <div class="faixa-conteudo">
                 <div class="faixa-item">
@@ -61,79 +58,93 @@
             </div>
         </section>
 
+        <!-- Container Um: Cards Renderizados via JS -->
         <section class="container-um" id="destaques">
-            <h2>Nossos Cafés Principais</h2>
-            <div class="cards-grid">
-                <div class="card">
-                    <i class="fa-solid fa-coffee"></i>
-                    <h3>Espresso Intenso</h3>
-                    <p>Corpo denso, notas de chocolate amargo e acidez equilibrada.</p>
+            <h2>Nossa Seleção Especial</h2>
+            <div class="cards-grid" id="cards-container">
+                <!-- Os cards serão inseridos dinamicamente pelo JS -->
+            </div>
+        </section>
+
+        <!-- Faixa Dois: Banner Promocional -->
+        <section class="faixa-dois" id="promocao">
+            <div class="banner-promo">
+                <h2>Experimente o Nosso Clube de Assinatura</h2>
+                <p>Receba cafés especiais inéditos todos os meses na sua casa com 20% de desconto no primeiro mês.</p>
+                <a href="#contato" class="btn btn-dark">Assinar Agora</a>
+            </div>
+        </section>
+
+        <!-- Container Dois: Carrossel com Texto Externo -->
+        <section class="container-dois" id="galeria">
+            <div class="carrossel-wrapper">
+                <div class="carrossel-texto">
+                    <h2>Nossa Cafeteria & Processo</h2>
+                    <p>Conheça o ambiente onde a mágica acontece. Desde o processo cuidadoso de moagem até o aconchego do nosso espaço feito para você relaxar e apreciar o melhor café.</p>
                 </div>
-                <div class="card">
-                    <i class="fa-solid fa-blender"></i>
-                    <h3>Cappuccino Gourmet</h3>
-                    <p>A combinação perfeita de café especial, leite vaporizado e cacau.</p>
-                </div>
-                <div class="card">
-                    <i class="fa-solid fa-whiskey-glass"></i>
-                    <h3>Cold Brew Especial</h3>
-                    <p>Extração a frio por 18 horas. Leve, refrescante e naturalmente doce.</p>
+
+                <div class="carrossel-container">
+                    <div class="carrossel-slides" id="carrossel-slides">
+                        <!-- As imagens serão inseridas dinamicamente pelo JS -->
+                    </div>
+                    <button class="carrossel-btn prev" id="prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carrossel-btn next" id="next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="carrossel-indicadores" id="carrossel-indicadores"></div>
                 </div>
             </div>
         </section>
 
-        <section class="faixa-dois" id="depoimentos">
-            <h2>O Que Dizem Nossos Clientes</h2>
+        <!-- Faixa Três: Comentários / Depoimentos -->
+        <section class="faixa-tres" id="depoimentos">
+            <h2>O Que Dizem Nossos Amantes de Café</h2>
             <div class="depoimentos-grid">
                 <div class="depoimento">
-                    <p>"O melhor aroma que já senti ao acordar. Não troco o Coffee por nada!"</p>
+                    <div class="estrelas">★★★★★</div>
+                    <p>"O melhor aroma que já senti ao acordar. A qualidade dos grãos é perceptível na primeira xícara!"</p>
                     <span>- Mariana Silva</span>
                 </div>
                 <div class="depoimento">
-                    <p>"A torra é impecável. O Cold Brew deles é simplesmente sensacional."</p>
+                    <div class="estrelas">★★★★★</div>
+                    <p>"A torra é impecável. O Cold Brew deles é simplesmente o mais refrescante da cidade."</p>
                     <span>- Carlos Eduardo</span>
+                </div>
+                <div class="depoimento">
+                    <div class="estrelas">★★★★★</div>
+                    <p>"Atendimento excelente e entrega super rápida. Os grãos chegam sempre novinhos."</p>
+                    <span>- Fernanda Lima</span>
                 </div>
             </div>
         </section>
-
-        <section class="container-dois">
-            <div class="sobre-nos">
-                <h2>Paixão em Cada Detalhe</h2>
-                <p>Nossa missão é transformar a sua rotina em um momento especial. Selecionamos produtores locais e valorizamos todo o processo — do plantio à sua xícara.</p>
-            </div>
-        </section>
-
-        <section class="faixa-tres" id="contato">
-            <div class="newsletter">
-                <h3>Receba ofertas e novidades exclusivas</h3>
-                <form class="form-newsletter" onsubmit="event.preventDefault();">
-                    <input type="email" placeholder="Digite seu e-mail..." required>
-                    <button type="submit">Inscrever-se</button>
-                </form>
-            </div>
-        </section>
-
     </main>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-brand">
-                <h3><i class="fa-solid fa-mug-hot"></i> COFFEE</h3>
-                <p>Sua pausa diária para o extraordinário.</p>
-            </div>
-            <div class="social-links">
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-            </div>
+    <section class="container-final" id="contato">
+        <div class="newsletter">
+            <h3>Receba ofertas e novidades exclusivas</h3>
+            <form class="form-newsletter">
+                <input type="email" placeholder="Digite seu e-mail..." required>
+                <button type="submit">Inscrever-se</button>
+            </form>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Coffee. Todos os direitos reservados.</p>
-        </div>
-    </footer>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3><i class="fa-solid fa-mug-hot"></i> COFFEE</h3>
+                    <p>Sua pausa diária para o extraordinário.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Coffee. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </section>
 
     <script src="js/script.js"></script>
-
 </body>
 
 </html>
