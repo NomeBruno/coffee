@@ -2,8 +2,10 @@
 
 Uma landing page moderna, responsiva e elegante desenvolvida para a **Coffee**, apresentando a marca, destaques de produtos, depoimentos de clientes e formulário de inscrição.
 
-![Licença MIT](https://img.shields.io/badge/license-MIT-green)
+[![Licença MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Tecnologias](https://img.shields.io/badge/tech-HTML5%20%7C%20CSS3%20%7C%20JS-blue)
+
+🔗 **Demonstração ao vivo:** [https://nomebruno.github.io/coffee/](https://nomebruno.github.io/coffee/)
 
 ---
 
